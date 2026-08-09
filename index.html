@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scottsdale Weather</title>
+</head>
+
+<body>
+
+<a class="weatherwidget-io"
+   href="https://forecast7.com/en/33d49n111d93/scottsdale/?unit=us"
+   data-label_1="SCOTTSDALE"
+   data-label_2="Weather today"
+   data-icons="Climacons Animated"
+   data-mode="Current"
+   data-theme="beige"
+   data-basecolor="rgba(241, 238, 229, 0)"
+   data-shadow="rgba(255, 255, 255, 0)"
+   data-textcolor="#dfd8ca"
+   data-cloudcolor="#dfd8ca">
+   SCOTTSDALE Weather today
+</a>
+
+<script>
+!function(d,s,id){
+  var js,fjs=d.getElementsByTagName(s)[0];
+  if(!d.getElementById(id)){
+    js=d.createElement(s);
+    js.id=id;
+    js.src='https://weatherwidget.io/js/widget.min.js';
+    fjs.parentNode.insertBefore(js,fjs);
+  }
+}(document,'script','weatherwidget-io-js');
+</script>
+
+</body>
+</html>
